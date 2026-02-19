@@ -1,10 +1,20 @@
+/*
+as first we added this selector *
+ to reset the margin and padding 
+ and box-sizing to border-box of the whole page
+*/
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
+/*
+as for the body we added display
+ flex and flex-direction column to 
+ make the page look like a column 
+ and align-items center to center the content
+*/
 body{
     display: flex;
     flex-direction: column;
@@ -13,17 +23,29 @@ body{
     font-family: sans-serif;
     background-color: #f1f1f1;
 }
-
+/*
+for the header we made the text-align center 
+and margin to 20px 0
+*/
 header{
     text-align: center;
     margin: 20px 0;
 }
 
+/*
+inside the header we modify the h1
+to have a font-size of 2.5rem and a color of #333 wich is close to black
+*/
 header h1{
     font-size: 2.5rem;
     color: #333;
 }
 
+/*
+for the main we made the width to 100% and max-width to 600px to make it responsive
+and background-color to #fff and padding to 20px and border-radius to 10px
+and box-shadow to 0 0 10px rgba(0, 0, 0, 0.2) to give it some shadow
+*/
 main{
     width: 100%;
     max-width: 600px;
@@ -33,22 +55,42 @@ main{
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
 }
 
+
+/*
+for the fieldset we made the border to none 
+and margin-bottom to remove the default border and set it 20px
+*/
 fieldset{
     border: none;
     margin-bottom: 20px;
 }
 
+
+/*
+for the legend we made the font-size to 1.5rem so we can make it bigger
+and color to #333 and margin-bottom to 10px
+*/
 legend{
     font-size: 1.5rem;
     color: #333;
     margin-bottom: 10px;
 }
 
+
+/*
+as for the form we made the display to flex and flex-direction to column 
+to make the form look like a stacked column
+*/
 form{
     display: flex;
     flex-direction: column;
 }
 
+
+/*
+for the div with class inputlabel we made the display to flex and flex-direction to column
+and margin-top to 10px and padding to 10px
+*/
 .inputlabel{
     display: flex;
     flex-direction: column;
@@ -56,12 +98,25 @@ form{
     padding: 10px;
 }
 
+
+/*
+for the label we made the font-size to 1.2rem 
+and color to #333 and margin-bottom to 5px
+*/
 label{
     font-size: 1.2rem;
     color: #333;
     margin-bottom: 5px;
 }
 
+
+/*
+
+as for the inputs we added text-align to center 
+and padding to 10px and font-size to 1.2rem 
+and border to none and border-radius to 5px
+and background-color to #f1f1f1 and color to #333
+*/
 input{
     padding: 10px;
     font-size: 1.2rem;
@@ -71,6 +126,10 @@ input{
     color: #333;
 }
 
+/*
+as for the input hold the the type submit we made the background-color to green 
+and color to #fff and cursor to pointer and padding to 10px and margin to 10px
+*/
 input[type="submit"]{
     background-color: green;
     color: #fff;
@@ -80,10 +139,18 @@ input[type="submit"]{
     align-self: center;
 }
 
+/*
+we put display content to center the button inside the form 
+because if we did the flex we need to add more properties
+*/
 #button{
     display:contents;
 }
 
+
+/*
+added the hover psuedo class to change the background-color to #333
+*/
 input[type="submit"]:hover{
     background-color: #333;
 }
@@ -92,11 +159,20 @@ nav{
     gap: 20px;
 }
 
+
+/*
+as for the navigation we removed the default 
+textdecoration using none and set the text color to blue
+*/
 a{
     text-decoration: none;
     color: blue;
 }
 
+
+/*
+as for the last link we set the color to red
+*/
 a:nth-last-child(1){
     color: red;
 }
